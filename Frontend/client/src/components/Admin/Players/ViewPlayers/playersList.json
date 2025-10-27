@@ -1,0 +1,148 @@
+{
+  "players": [
+    {
+      "player_id": 515125,
+      "first_name": "Ahmed",
+      "last_name": "Edwan",
+      "squad_name": "First Team",
+      "position": "Playmaker",
+      "t_shirt": 7,
+      "age": 24
+    },
+    {
+      "player_id": 515126,
+      "first_name": "Mohamed",
+      "last_name": "Ali",
+      "squad_name": "First Team",
+      "position": "Striker",
+      "t_shirt": 9,
+      "age": 26
+    },
+    {
+      "player_id": 515127,
+      "first_name": "Omar",
+      "last_name": "Hassan",
+      "squad_name": "First Team",
+      "position": "Defender",
+      "t_shirt": 4,
+      "age": 27
+    },
+    {
+      "player_id": 515128,
+      "first_name": "Khaled",
+      "last_name": "Youssef",
+      "squad_name": "First Team",
+      "position": "Midfielder",
+      "t_shirt": 8,
+      "age": 25
+    },
+    {
+      "player_id": 515129,
+      "first_name": "Hassan",
+      "last_name": "Mahmoud",
+      "squad_name": "First Team",
+      "position": "Goalkeeper",
+      "t_shirt": 1,
+      "age": 29
+    },
+    {
+      "player_id": 515130,
+      "first_name": "Youssef",
+      "last_name": "Ibrahim",
+      "squad_name": "First Team",
+      "position": "Winger",
+      "t_shirt": 10,
+      "age": 22
+    },
+    {
+      "player_id": 515131,
+      "first_name": "Mahmoud",
+      "last_name": "Said",
+      "squad_name": "First Team",
+      "position": "Defender",
+      "t_shirt": 5,
+      "age": 28
+    },
+    {
+      "player_id": 515132,
+      "first_name": "Tarek",
+      "last_name": "Fathy",
+      "squad_name": "First Team",
+      "position": "Midfielder",
+      "t_shirt": 12,
+      "age": 24
+    },
+    {
+      "player_id": 515133,
+      "first_name": "Mostafa",
+      "last_name": "Hany",
+      "squad_name": "First Team",
+      "position": "Striker",
+      "t_shirt": 11,
+      "age": 23
+    },
+    {
+      "player_id": 515134,
+      "first_name": "Karim",
+      "last_name": "Hussein",
+      "squad_name": "First Team",
+      "position": "Defender",
+      "t_shirt": 3,
+      "age": 26
+    },
+    {
+      "player_id": 515135,
+      "first_name": "Samir",
+      "last_name": "Ahmed",
+      "squad_name": "First Team",
+      "position": "Midfielder",
+      "t_shirt": 14,
+      "age": 25
+    },
+    {
+      "player_id": 515136,
+      "first_name": "Ehab",
+      "last_name": "Mansour",
+      "squad_name": "First Team",
+      "position": "Winger",
+      "t_shirt": 16,
+      "age": 24
+    },
+    {
+      "player_id": 515137,
+      "first_name": "Hisham",
+      "last_name": "Saber",
+      "squad_name": "First Team",
+      "position": "Playmaker",
+      "t_shirt": 15,
+      "age": 27
+    },
+    {
+      "player_id": 515138,
+      "first_name": "Amr",
+      "last_name": "Nabil",
+      "squad_name": "",
+      "position": "Midfielder",
+      "t_shirt": 18,
+      "age": 22
+    },
+    {
+      "player_id": 515139,
+      "first_name": "Hady",
+      "last_name": "Osman",
+      "squad_name": "First Team",
+      "position": "Defender",
+      "t_shirt": 19,
+      "age": 26
+    },
+    {
+      "player_id": 515140,
+      "first_name": "Ramadan",
+      "last_name": "Sami",
+      "squad_name": "First Team",
+      "position": "Winger",
+      "t_shirt": 20,
+      "age": 21
+    }
+  ]
+}
